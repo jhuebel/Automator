@@ -2,6 +2,10 @@
 
 A web application for managing and automating IaaS scripts. Built with Laravel, Livewire, and Reverb, it runs on any Linux distribution with PHP 8.3+.
 
+If you enjoy Automator, you can support its development:
+
+<a href="https://buymeacoffee.com/jhuebel"><img src="https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me A Coffee"></a>
+
 ## Screenshots
 
 | | |
